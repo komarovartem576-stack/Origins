@@ -1,32 +1,32 @@
 # Origins
 
-Origins — приложение для поиска открытых проектов, ИИ-инструментов и научных публикаций. Соберите личную библиотеку и перенесите её с компьютера на телефон.
+Origins helps you discover open-source projects, AI tools, and research papers. Build a personal library and move it between your Windows PC and Android device.
 
-## Скачать
+## Download
 
-[Сборки и описание релиза Origins 0.7.0](https://github.com/komarovartem576-stack/Origins/releases)
+Get Origins 0.7.0 from the [public beta release page](https://github.com/komarovartem576-stack/Origins/releases/tag/v0.7.0).
 
-| Файл | Назначение |
+| File | What to use it for |
 | --- | --- |
-| Windows x64 EXE | Запуск без установки. Требуется Microsoft Edge WebView2 Runtime. |
-| Windows x64 MSI | Установка с офлайн-дистрибутивом WebView2. |
-| Android APK | Бета-сборка для Android 7.0 и новее. |
-| SHA256SUMS.txt | Контрольные суммы для сверки загруженных файлов. |
+| Windows x64 EXE | Run without installing. Requires Microsoft Edge WebView2 Runtime. |
+| Windows x64 MSI | Install on Windows x64. Includes the offline WebView2 installer. |
+| Android APK | Install the beta on Android 7.0 or later. |
+| SHA256SUMS.txt | Verify your downloads. |
 
-## Возможности
+## Features
 
-- **Каталог проектов.** Фильтры по языку, звёздам и архивному статусу, сравнение проектов и сохранённые поиски.
-- **Релизы.** Просмотр версий и файлов, подбор сборки по платформе, подписки на обновления. На Windows доступна загрузка с отображением прогресса.
-- **ИИ-инструменты и исследования.** Материалы из MCP Registry и GitHub, научные статьи из arXiv и OpenAlex.
-- **Библиотека.** Избранное, коллекции и заметки. Сохранённые карточки доступны офлайн.
-- **Общие ссылки.** На Android открывается системное меню отправки, на Windows ссылка копируется в буфер обмена.
+- **Project catalog.** Filter by programming language, stars, and archive status. Compare projects and save frequent searches.
+- **Releases.** Browse versions and files, find a build for your platform, and follow projects for updates. On Windows, track download progress in Origins.
+- **AI tools and research.** Explore tools from the MCP Registry and GitHub, and browse papers from arXiv and OpenAlex.
+- **Personal library.** Save favorites, organize collections, and add notes. Saved entries are available offline.
+- **Share links.** Android opens the system share menu. Windows copies the source link to the clipboard.
 
-## Перенос библиотеки
+## Transfer your library
 
-Откройте **Настройки → Перенос библиотеки → Экспорт**. Сохраните JSON и откройте его на другом устройстве через **Импорт**. Origins покажет число новых записей перед объединением. Файл включает избранное, коллекции, подписки и сохранённые поиски. Заметки, история, загрузки и данные входа хранятся отдельно.
+Go to **Settings → Transfer library → Export**. Move the JSON file to your other device and choose **Import**. Origins shows how many new entries will be added before you merge them. The file includes favorites, collections, subscriptions, and saved searches. Notes, history, downloaded files, and sign-in data are stored separately.
 
-## Вход и обратная связь
+## Sign-in and feedback
 
-Каталог доступен в гостевом режиме. При настроенном входе через GitHub авторизация проходит в браузере. Данные библиотеки хранятся локально.
+You can browse the catalog as a guest. When GitHub sign-in is configured, authorization takes place in your browser. Your library stays on your device.
 
-Чтобы сообщить об ошибке, откройте **Настройки → О приложении → Сообщить о проблеме**. При первом запросе может понадобиться адрес komarovartem576-stack/Origins. В отчёте укажите версию, платформу, шаги и фактический результат. [Создать GitHub Issue](https://github.com/komarovartem576-stack/Origins/issues/new)
+To report a problem, go to **Settings → About → Report a problem**. If prompted for the repository, enter komarovartem576-stack/Origins. Include the version, platform, steps to reproduce, and what happened. [Open a GitHub issue](https://github.com/komarovartem576-stack/Origins/issues/new)
